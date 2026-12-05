@@ -120,6 +120,7 @@ set(DLINTST
   dchksp.f dchksy.f dchksy_rook.f dchksy_rk.f
   dchksy_aa.f dchksy_aa_2stage.f
   dchktb.f dchktp.f dchktr.f
+  dchktr_mod.f derrtr_mod.f
   dchktz.f
   ddrvgt.f ddrvls.f ddrvpb.f
   ddrvpp.f ddrvpt.f ddrvsp.f ddrvsy_rook.f ddrvsy_rk.f
